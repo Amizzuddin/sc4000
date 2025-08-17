@@ -74,4 +74,4 @@ repos:
     rev: v1.28.3
     hooks:
       - id: typos
-        exclude: .*\.eds$
+        exclude: '(\.eds$|\.ipynb$)'

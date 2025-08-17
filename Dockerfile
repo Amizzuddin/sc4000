@@ -10,7 +10,11 @@ ARG REPOSITORY
 ENV PROJECT=${REPOSITORY}
 ENV PYTHONPATH=${WORKSPACE}
 
+ENV DEBIAN_FRONTEND=noninteractive
+
 SHELL ["/bin/bash", "-c"]
+
+RUN echo alias ll=\'ls -alF\' >>  ~/.bashrc
 
 # UPDATE and UPGRADE related
 # using RUN cache to speed up and prevent fetch all of your packages from the internet each time
@@ -24,6 +28,10 @@ RUN --mount=target=/var/lib/apt/lists,type=cache,id=apt \
     apt-get install -y --no-install-recommends \
     wget \
     python3-pip
+
+COPY requirements.txt ./
+RUN --mount=type=cache,id=pip,target=/root/.cache/${REPOSITORY} \
+    python3 -m pip install --upgrade -r requirements.txt
 
 # Copy Workspace into the container
 # COPY workspace /root/workspace
@@ -56,6 +64,9 @@ RUN --mount=target=/var/lib/apt/lists,type=cache,id=apt \
 COPY .devcontainer/requirements.txt .
 RUN --mount=type=cache,id=pip,target=/root/.cache \
     python3 -m pip install --upgrade -r requirements.txt
+
+# Add Git autocompletion
+RUN echo "source /usr/share/bash-completion/completions/git" >> ~/.bashrc
 
 # Set this for podman devcontainer mounting source code folder from host
 # otherwise there is warning dubious ownership

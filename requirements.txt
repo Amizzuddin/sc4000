@@ -1,0 +1,8 @@
+ipykernel
+notebook
+numpy
+pandas
+plotly
+pydantic
+pydantic-yaml
+typing

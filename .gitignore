@@ -5,3 +5,6 @@ __pycache__
 .coverage
 .mypy_cache
 test_coverage.md
+kaggle.json
+kaggle
+sandbox

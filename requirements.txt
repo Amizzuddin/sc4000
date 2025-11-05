@@ -1,8 +1,16 @@
+cudf-cu11
+cupy-cuda11x
 ipykernel
+matplotlib
 notebook
 numpy
 pandas
 plotly
+polars
 pydantic
 pydantic-yaml
+scikit-learn
+seaborn
+torch
 typing
+xgboost

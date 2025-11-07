@@ -154,9 +154,9 @@ generate_env_file(){
     do
         if [ $LOOP_COUNTER -eq 0 ]; then
             # Ensure contents in ${COMPOSES}/.env is overwritten
-            echo "export ${KEY}=${ENVIRONMENTS_VARIABLES[$KEY]}" > $COMPOSES_DIRECTORY/.env
+            echo "${KEY}=${ENVIRONMENTS_VARIABLES[$KEY]}" > $COMPOSES_DIRECTORY/.env
         else
-            echo "export ${KEY}=${ENVIRONMENTS_VARIABLES[$KEY]}" >> $COMPOSES_DIRECTORY/.env
+            echo "${KEY}=${ENVIRONMENTS_VARIABLES[$KEY]}" >> $COMPOSES_DIRECTORY/.env
         fi
 
         if [  $? -ne 0 ]; then

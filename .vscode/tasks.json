@@ -1,0 +1,25 @@
+{
+    "version": "2.0.0",
+    "presentation": {
+        "panel": "shared",
+        "showReuseMessage": true,
+        "clear": true
+    },
+    "problemMatcher":[],
+    "options": {
+        "cwd": "${workspaceFolder}/workspace",
+        "env": {
+
+        }
+    },
+    "tasks": [
+        {
+            "label": "Execute Main Python Script",
+            "type": "shell",
+            "command": "python3",
+            "args": [
+                "main.py"
+            ],
+        }
+    ]
+}

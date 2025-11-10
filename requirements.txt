@@ -1,6 +1,8 @@
-cudf-cu11
-cupy-cuda11x
+cudf-cu12
+cudf-polars-cu12
+cupy-cuda12x
 ipykernel
+lightgbm
 matplotlib
 notebook
 numpy

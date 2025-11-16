@@ -24,5 +24,10 @@
 	],
 	"python.testing.unittestEnabled": false,
 	"python.testing.pytestEnabled": true,
-    "notebook.output.textLineLimit": 100
+    "notebook.output.textLineLimit": 100,
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "*.txt": "default",
+        "file:/**/*.parquet": "jupyter-data-wrangler"
+    }
 }

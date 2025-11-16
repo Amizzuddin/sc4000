@@ -15,4 +15,4 @@ scikit-learn
 seaborn
 torch
 typing
-xgboost
+xgboost==2.0.3

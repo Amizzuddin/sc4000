@@ -6,5 +6,8 @@ __pycache__
 .mypy_cache
 test_coverage.md
 kaggle.json
-kaggle
+kaggle*
+*.npy
 sandbox
+*.csv
+*.parquet
